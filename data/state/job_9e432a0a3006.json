@@ -1,0 +1,43 @@
+{
+  "job_id": "job_9e432a0a3006",
+  "doc_path": "/Users/ngananhngo/Downloads/example_agentic_handwriting_1.pdf",
+  "ocr_text": "TEXT EXTRACTED BY LLM",
+  "extracted_request": {
+    "request_id": "",
+    "requester": "",
+    "site": "",
+    "priority": "normal",
+    "items": [],
+    "notes": "",
+    "qa_release_code": null
+  },
+  "confidence": 0.78,
+  "validation_errors": [],
+  "needs_review": false,
+  "inventory_snapshot": {
+    "inventory_candidates": {},
+    "substitutions": {},
+    "policy_context": {
+      "requires_supervisor_for_urgent_over_20": true,
+      "same_day_cutoff": "17:00",
+      "needs_qa_release": true,
+      "insufficient_stock_rule": true
+    }
+  },
+  "dispatch_plan": {
+    "pick_list": [],
+    "substitutions": [],
+    "approvals_required": [
+      "QA release code missing for finished goods dispatch."
+    ],
+    "warnings": [
+      "Request contains no items."
+    ]
+  },
+  "execution_actions": [],
+  "audit_log": [],
+  "timestamps": {
+    "created_at": "2026-03-06T14:26:34.322053+00:00",
+    "updated_at": "2026-03-06T14:26:59.693229+00:00"
+  }
+}

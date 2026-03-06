@@ -1,0 +1,37 @@
+{
+  "job_id": "job_e54f870a731a",
+  "doc_path": "/Users/ngananhngo/Downloads/example_agentic_handwriting_1.pdf",
+  "ocr_text": "TEXT EXTRACTED BY LLM",
+  "extracted_request": {
+    "request_id": "REQ-2023-08-01-001",
+    "requester": "John Doe",
+    "site": "Warehouse A",
+    "priority": "normal",
+    "items": [
+      {
+        "part_no": "ABC-1234",
+        "qty": 5
+      },
+      {
+        "part_no": "XYZ-5678",
+        "qty": 12
+      }
+    ],
+    "notes": "Please expedite delivery for ABC-1234. Contact person: Jane Smith ext 101.",
+    "qa_release_code": "QA-789"
+  },
+  "confidence": 0.78,
+  "validation_errors": [
+    "items[0] part_no 'ABC-1234' does not exist in parts_master.csv",
+    "items[1] part_no 'XYZ-5678' does not exist in parts_master.csv"
+  ],
+  "needs_review": true,
+  "inventory_snapshot": {},
+  "dispatch_plan": {},
+  "execution_actions": [],
+  "audit_log": [],
+  "timestamps": {
+    "created_at": "2026-03-06T14:27:42.077143+00:00",
+    "updated_at": "2026-03-06T14:27:46.045542+00:00"
+  }
+}

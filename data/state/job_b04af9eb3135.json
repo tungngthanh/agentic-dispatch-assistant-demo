@@ -1,0 +1,25 @@
+{
+  "job_id": "job_b04af9eb3135",
+  "doc_path": "/Users/ngananhngo/Downloads/example_agentic_handwriting_1.pdf",
+  "ocr_text": "TEXT EXTRACTED BY LLM",
+  "extracted_request": {
+    "request_id": "TEXT EXTRACTED BY LLM",
+    "requester": "N/A",
+    "site": "N/A",
+    "priority": "normal",
+    "items": [],
+    "notes": "No specific fields found for extraction within the provided OCR text placeholder.",
+    "qa_release_code": null
+  },
+  "confidence": 0.78,
+  "validation_errors": [],
+  "needs_review": false,
+  "inventory_snapshot": {},
+  "dispatch_plan": {},
+  "execution_actions": [],
+  "audit_log": [],
+  "timestamps": {
+    "created_at": "2026-03-06T14:32:18.842059+00:00",
+    "updated_at": "2026-03-06T14:32:25.986960+00:00"
+  }
+}

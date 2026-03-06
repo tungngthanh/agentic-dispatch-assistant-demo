@@ -1,0 +1,30 @@
+{
+  "job_id": "job_abf1abc5217b",
+  "doc_path": "/Users/ngananhngo/Downloads/example_agentic_handwriting_1.pdf",
+  "ocr_text": "SCANNED_PDF_NO_TEXT | Simulated OCR output: please plug in on-prem OCR engine.",
+  "extracted_request": {
+    "request_id": "N/A",
+    "requester": "John",
+    "site": "Press Line 3",
+    "priority": "urgent",
+    "items": [
+      {
+        "part_no": "BRK-PAD-AX17",
+        "qty": 12
+      }
+    ],
+    "notes": "ASAP delivery!!",
+    "qa_release_code": null
+  },
+  "confidence": 0.78,
+  "validation_errors": [],
+  "needs_review": false,
+  "inventory_snapshot": {},
+  "dispatch_plan": {},
+  "execution_actions": [],
+  "audit_log": [],
+  "timestamps": {
+    "created_at": "2026-03-06T14:33:45.033459+00:00",
+    "updated_at": "2026-03-06T14:34:01.784020+00:00"
+  }
+}

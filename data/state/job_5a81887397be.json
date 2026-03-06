@@ -1,0 +1,135 @@
+{
+  "job_id": "job_5a81887397be",
+  "doc_path": "./data/slips/slip_001.txt",
+  "ocr_text": "Delivery Slip (手写扫描模拟)\nReq ID: REQ-2026-0001\nRequester: 陈伟 / Chen Wei\nSite: SG-DC1\nPriority: urgent 加急\nItem 1: Part P-1001  qty: 24\nNote: 现场紧急维修, need same-day pickup before 17:00.\nQA-7788\n",
+  "extracted_request": {
+    "request_id": "REQ-MOCK-001",
+    "requester": "Alex Tan",
+    "site": "SG-DC1",
+    "priority": "urgent",
+    "items": [
+      {
+        "part_no": "P-1001",
+        "qty": 24
+      }
+    ],
+    "notes": "Derived in mock mode from OCR fixture.",
+    "qa_release_code": "QA-7788"
+  },
+  "confidence": 0.88,
+  "validation_errors": [],
+  "needs_review": false,
+  "inventory_snapshot": {
+    "inventory_candidates": {
+      "P-1001": [
+        {
+          "part_no": "P-1001",
+          "location_id": "SG-DC1",
+          "on_hand": 45,
+          "reserved": 5,
+          "available": 40,
+          "country": "SG",
+          "site_name": "Singapore Distribution Center 1",
+          "timezone": "Asia/Singapore",
+          "pickup_cutoff_local": "17:00"
+        },
+        {
+          "part_no": "P-1001",
+          "location_id": "MY-DC1",
+          "on_hand": 20,
+          "reserved": 3,
+          "available": 17,
+          "country": "MY",
+          "site_name": "Malaysia Distribution Center 1",
+          "timezone": "Asia/Kuala_Lumpur",
+          "pickup_cutoff_local": "17:00"
+        }
+      ],
+      "P-1002": [
+        {
+          "part_no": "P-1002",
+          "location_id": "SG-DC2",
+          "on_hand": 50,
+          "reserved": 10,
+          "available": 40,
+          "country": "SG",
+          "site_name": "Singapore Distribution Center 2",
+          "timezone": "Asia/Singapore",
+          "pickup_cutoff_local": "17:00"
+        },
+        {
+          "part_no": "P-1002",
+          "location_id": "MY-HUB1",
+          "on_hand": 8,
+          "reserved": 1,
+          "available": 7,
+          "country": "MY",
+          "site_name": "Malaysia Hub 1",
+          "timezone": "Asia/Kuala_Lumpur",
+          "pickup_cutoff_local": "17:00"
+        }
+      ],
+      "P-1003": [
+        {
+          "part_no": "P-1003",
+          "location_id": "SG-HUB1",
+          "on_hand": 15,
+          "reserved": 0,
+          "available": 15,
+          "country": "SG",
+          "site_name": "Singapore Hub 1",
+          "timezone": "Asia/Singapore",
+          "pickup_cutoff_local": "17:00"
+        }
+      ]
+    },
+    "substitutions": {
+      "P-1001": [
+        "P-1002",
+        "P-1003"
+      ]
+    },
+    "policy_context": {
+      "requires_supervisor_for_urgent_over_20": true,
+      "same_day_cutoff": "17:00",
+      "needs_qa_release": true,
+      "insufficient_stock_rule": true
+    }
+  },
+  "dispatch_plan": {
+    "pick_list": [
+      {
+        "part_no": "P-1001",
+        "qty": 24,
+        "location_id": "SG-DC1"
+      }
+    ],
+    "substitutions": [],
+    "approvals_required": [
+      "Supervisor approval required for urgent qty > 20.",
+      "Supervisor approval required for urgent dispatch item qty > 20."
+    ],
+    "warnings": []
+  },
+  "execution_actions": [
+    "Create dispatch ticket in WMS.",
+    "Print pick list and hand over to warehouse operator.",
+    "Reserve 24 of P-1001 at SG-DC1.",
+    "Collect approvals before shipment release.",
+    "Notify requester with ETA and tracking reference."
+  ],
+  "execution_mode": "dry_run",
+  "audit_log": [
+    {
+      "timestamp": "2026-03-05T18:10:24.795762+00:00",
+      "stage": "execute",
+      "mode": "dry_run",
+      "action_count": 5,
+      "status": "ready"
+    }
+  ],
+  "timestamps": {
+    "created_at": "2026-03-05T18:10:10.351221+00:00",
+    "updated_at": "2026-03-05T18:10:24.796574+00:00"
+  }
+}

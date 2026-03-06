@@ -1,0 +1,55 @@
+{
+  "job_id": "job_a034026fc49d",
+  "doc_path": "/Users/ngananhngo/Downloads/example_agentic_handwriting.png",
+  "ocr_text": "SCANNED_IMAGE_NO_OCR | Simulated OCR output from image file. source=example_agentic_handwriting.png",
+  "extracted_request": {
+    "request_id": "",
+    "requester": "",
+    "site": "",
+    "priority": "normal",
+    "items": [],
+    "notes": "",
+    "qa_release_code": null
+  },
+  "confidence": 0.78,
+  "validation_errors": [],
+  "needs_review": false,
+  "inventory_snapshot": {
+    "inventory_candidates": {},
+    "substitutions": {},
+    "policy_context": {
+      "requires_supervisor_for_urgent_over_20": true,
+      "same_day_cutoff": "17:00",
+      "needs_qa_release": true,
+      "insufficient_stock_rule": true
+    }
+  },
+  "dispatch_plan": {
+    "pick_list": [],
+    "substitutions": [],
+    "approvals_required": [
+      "QA release code missing for finished goods dispatch."
+    ],
+    "warnings": [
+      "No items found in the dispatch request."
+    ]
+  },
+  "execution_actions": [
+    "Obtain approval: QA release code missing for finished goods dispatch.",
+    "Warning: No items found in the dispatch request."
+  ],
+  "execution_mode": "dry_run",
+  "audit_log": [
+    {
+      "timestamp": "2026-03-05T18:28:02.201846+00:00",
+      "stage": "execute",
+      "mode": "dry_run",
+      "action_count": 2,
+      "status": "ready"
+    }
+  ],
+  "timestamps": {
+    "created_at": "2026-03-05T18:26:04.388905+00:00",
+    "updated_at": "2026-03-05T18:28:02.202655+00:00"
+  }
+}

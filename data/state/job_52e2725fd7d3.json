@@ -1,0 +1,119 @@
+{
+  "job_id": "job_52e2725fd7d3",
+  "doc_path": "/Users/ngananhngo/Downloads/example_agentic_handwriting_1.pdf",
+  "ocr_text": "SCANNED_PDF_NO_TEXT | Simulated OCR output: please plug in on-prem OCR engine.",
+  "extracted_request": {
+    "request_id": null,
+    "requester": "John",
+    "site": "Press Line 3",
+    "priority": "urgent",
+    "items": [
+      {
+        "part_no": "BRK-PAD-AX17",
+        "qty": 12
+      }
+    ],
+    "notes": "ASAP delivery!!",
+    "qa_release_code": null
+  },
+  "confidence": 0.78,
+  "validation_errors": [],
+  "needs_review": false,
+  "inventory_snapshot": {
+    "inventory_candidates": {
+      "BRK-PAD-AX17": [
+        {
+          "part_no": "BRK-PAD-AX17",
+          "location_id": "SG-DC1",
+          "on_hand": 5,
+          "reserved": 0,
+          "available": 5,
+          "country": "SG",
+          "site_name": "Singapore Distribution Center 1",
+          "timezone": "Asia/Singapore",
+          "pickup_cutoff_local": "17:00"
+        },
+        {
+          "part_no": "BRK-PAD-AX17",
+          "location_id": "SG-DC2",
+          "on_hand": 4,
+          "reserved": 0,
+          "available": 4,
+          "country": "SG",
+          "site_name": "Singapore Distribution Center 2",
+          "timezone": "Asia/Singapore",
+          "pickup_cutoff_local": "17:00"
+        },
+        {
+          "part_no": "BRK-PAD-AX17",
+          "location_id": "MY-DC1",
+          "on_hand": 3,
+          "reserved": 0,
+          "available": 3,
+          "country": "MY",
+          "site_name": "Malaysia Distribution Center 1",
+          "timezone": "Asia/Kuala_Lumpur",
+          "pickup_cutoff_local": "17:00"
+        }
+      ],
+      "nan": []
+    },
+    "substitutions": {
+      "BRK-PAD-AX17": [
+        "nan"
+      ]
+    },
+    "policy_context": {
+      "requires_supervisor_for_urgent_over_20": true,
+      "same_day_cutoff": "17:00",
+      "needs_qa_release": true,
+      "insufficient_stock_rule": true
+    }
+  },
+  "dispatch_plan": {
+    "pick_list": [
+      {
+        "part_no": "BRK-PAD-AX17",
+        "qty": 5,
+        "location_id": "SG-DC1"
+      },
+      {
+        "part_no": "BRK-PAD-AX17",
+        "qty": 4,
+        "location_id": "SG-DC2"
+      },
+      {
+        "part_no": "BRK-PAD-AX17",
+        "qty": 3,
+        "location_id": "MY-DC1"
+      }
+    ],
+    "substitutions": [],
+    "approvals_required": [
+      "QA Release",
+      "QA release code missing for finished goods dispatch."
+    ],
+    "warnings": []
+  },
+  "execution_actions": [
+    "Request approval: QA Release",
+    "Request approval: QA release code missing for finished goods dispatch.",
+    "Pick 5 of BRK-PAD-AX17 from SG-DC1",
+    "Pick 4 of BRK-PAD-AX17 from SG-DC2",
+    "Pick 3 of BRK-PAD-AX17 from MY-DC1"
+  ],
+  "execution_mode": "dry_run",
+  "audit_log": [
+    {
+      "timestamp": "2026-03-06T13:13:31.723283+00:00",
+      "stage": "execute",
+      "mode": "dry_run",
+      "action_count": 5,
+      "status": "ready"
+    }
+  ],
+  "timestamps": {
+    "created_at": "2026-03-06T13:05:13.270405+00:00",
+    "updated_at": "2026-03-06T13:13:31.724096+00:00"
+  }
+}

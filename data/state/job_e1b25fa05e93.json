@@ -1,0 +1,37 @@
+{
+  "job_id": "job_e1b25fa05e93",
+  "doc_path": "/Users/ngananhngo/Downloads/example_agentic_handwriting_1.pdf",
+  "ocr_text": "TEXT EXTRACTED BY LLM",
+  "extracted_request": {
+    "request_id": "REQ-789-ALPHA",
+    "requester": "Alice Wonderland",
+    "site": "Production Line B, Area 5",
+    "priority": "normal",
+    "items": [
+      {
+        "part_no": "PN-555-XYZ",
+        "qty": 15
+      },
+      {
+        "part_no": "PN-678-ABC",
+        "qty": 3
+      }
+    ],
+    "notes": "Please expedite if possible. Contact security upon arrival for gate access.",
+    "qa_release_code": "QAR-2023-FGH"
+  },
+  "confidence": 0.78,
+  "validation_errors": [
+    "items[0] part_no 'PN-555-XYZ' does not exist in parts_master.csv",
+    "items[1] part_no 'PN-678-ABC' does not exist in parts_master.csv"
+  ],
+  "needs_review": true,
+  "inventory_snapshot": {},
+  "dispatch_plan": {},
+  "execution_actions": [],
+  "audit_log": [],
+  "timestamps": {
+    "created_at": "2026-03-06T14:27:06.902143+00:00",
+    "updated_at": "2026-03-06T14:27:13.447169+00:00"
+  }
+}

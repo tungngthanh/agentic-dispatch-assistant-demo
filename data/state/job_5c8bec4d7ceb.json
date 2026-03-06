@@ -1,0 +1,90 @@
+{
+  "job_id": "job_5c8bec4d7ceb",
+  "doc_path": "/Users/ngananhngo/Downloads/example_agentic_handwriting.pdf",
+  "ocr_text": "SCANNED_PDF_NO_TEXT | Simulated OCR output: please plug in on-prem OCR engine.",
+  "extracted_request": {
+    "request_id": "",
+    "requester": "John",
+    "site": "Press Line 3",
+    "priority": "urgent",
+    "items": [
+      {
+        "part_no": "BRK-PAD-AX17",
+        "qty": 12
+      },
+      {
+        "part_no": "AX16",
+        "qty": 10
+      }
+    ],
+    "notes": "ASAP delivery!! Quick processing!",
+    "qa_release_code": null
+  },
+  "confidence": 0.78,
+  "validation_errors": [
+    "items[0] part_no 'BRK-PAD-AX17' does not exist in parts_master.csv",
+    "items[1] part_no 'AX16' does not exist in parts_master.csv"
+  ],
+  "needs_review": true,
+  "inventory_snapshot": {
+    "inventory_candidates": {
+      "BRK-PAD-AX17": [],
+      "AX16": []
+    },
+    "substitutions": {
+      "BRK-PAD-AX17": [],
+      "AX16": []
+    },
+    "policy_context": {
+      "requires_supervisor_for_urgent_over_20": true,
+      "same_day_cutoff": "17:00",
+      "needs_qa_release": true,
+      "insufficient_stock_rule": true
+    }
+  },
+  "dispatch_plan": {
+    "pick_list": [],
+    "substitutions": [],
+    "approvals_required": [
+      "QA Release Code required.",
+      "Supervisor approval required for urgent request with total quantity over 20 units.",
+      "QA release code missing for finished goods dispatch."
+    ],
+    "warnings": [
+      "Insufficient stock for BRK-PAD-AX17. Requested: 12, Available: 0.",
+      "Insufficient stock for AX16. Requested: 10, Available: 0.",
+      "QA release code is missing for this request.",
+      "Policy check: planned qty for BRK-PAD-AX17 is 0, requested 12.",
+      "Policy check: planned qty for AX16 is 0, requested 10.",
+      "Source extraction has validation errors; manual review recommended.",
+      "Coverage shortfall for BRK-PAD-AX17: planned=0 requested=12",
+      "Coverage shortfall for AX16: planned=0 requested=10"
+    ]
+  },
+  "execution_actions": [
+    "Initiate dry run assessment of dispatch plan.",
+    "Evaluate 'approvals_required' for pending authorizations.",
+    "Evaluate 'warnings' for critical issues.",
+    "Detect pending approvals: QA Release Code (required/missing) and Supervisor approval for urgent requests.",
+    "Detect critical stock issues: Insufficient stock, policy violations, and coverage shortfalls for BRK-PAD-AX17 and AX16.",
+    "Detect source extraction validation errors.",
+    "Confirm empty 'pick_list', indicating no items are currently available for physical processing.",
+    "Conclude: Dispatch plan is blocked and cannot proceed to physical execution.",
+    "Action: Recommend manual intervention to resolve all identified blockers.",
+    "Action: Halt automated dispatch process."
+  ],
+  "execution_mode": "dry_run",
+  "audit_log": [
+    {
+      "timestamp": "2026-03-05T18:38:31.572003+00:00",
+      "stage": "execute",
+      "mode": "dry_run",
+      "action_count": 10,
+      "status": "ready"
+    }
+  ],
+  "timestamps": {
+    "created_at": "2026-03-05T18:37:06.312853+00:00",
+    "updated_at": "2026-03-05T18:38:31.572699+00:00"
+  }
+}

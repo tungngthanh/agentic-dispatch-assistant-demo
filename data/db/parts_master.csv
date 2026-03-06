@@ -1,0 +1,7 @@
+part_no,part_name,uom,category,compatible_substitutes
+P-1001,Bearing Kit A,EA,finished_goods,P-1002|P-1003
+P-1002,Bearing Kit B,EA,finished_goods,P-1001|P-1003
+P-1003,Bearing Kit C,EA,finished_goods,P-1001
+P-2001,Seal Ring X,EA,component,P-2002
+P-2002,Seal Ring Y,EA,component,P-2001
+BRK-PAD-AX17,Brake Pad AX17,EA,component,

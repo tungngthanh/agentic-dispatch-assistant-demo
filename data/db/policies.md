@@ -1,0 +1,4 @@
+- urgent dispatch requires supervisor approval if qty > 20 per item
+- cutoff time same-day pickup 17:00 local
+- finished goods dispatch must include QA release code
+- if available < requested qty propose substitutes or split shipment

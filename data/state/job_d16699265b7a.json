@@ -1,0 +1,25 @@
+{
+  "job_id": "job_d16699265b7a",
+  "doc_path": "/Users/ngananhngo/Downloads/example_agentic_handwriting.pdf",
+  "ocr_text": "SCANNED_PDF_NO_TEXT | Simulated OCR output: please plug in on-prem OCR engine.",
+  "extracted_request": {
+    "request_id": "",
+    "requester": "",
+    "site": "",
+    "priority": "normal",
+    "items": [],
+    "notes": "Could not extract information from OCR text: 'SCANNED_PDF_NO_TEXT | Simulated OCR output: please plug in on-prem OCR engine.'",
+    "qa_release_code": null
+  },
+  "confidence": 0.78,
+  "validation_errors": [],
+  "needs_review": false,
+  "inventory_snapshot": {},
+  "dispatch_plan": {},
+  "execution_actions": [],
+  "audit_log": [],
+  "timestamps": {
+    "created_at": "2026-03-05T18:30:09.167290+00:00",
+    "updated_at": "2026-03-05T18:30:14.610181+00:00"
+  }
+}

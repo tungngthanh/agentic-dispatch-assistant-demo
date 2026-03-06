@@ -1,0 +1,8 @@
+Delivery Slip (手写扫描模拟)
+Req ID: REQ-2026-0001
+Requester: 陈伟 / Chen Wei
+Site: SG-DC1
+Priority: urgent 加急
+Item 1: Part P-1001  qty: 24
+Note: 现场紧急维修, need same-day pickup before 17:00.
+QA-7788

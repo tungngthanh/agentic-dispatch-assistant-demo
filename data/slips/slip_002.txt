@@ -1,0 +1,8 @@
+Warehouse Request 单据
+Req ID: REQ-2026-0002
+Requester: Nur Aisyah
+Site: MY-DC1
+Priority: normal
+Item 1: Part P-2001 qty: 10
+Item 2: Part P-9999 qty: 3
+备注: 第二项编号可能写错，请复核。

@@ -1,0 +1,6 @@
+location_id,country,site_name,timezone,pickup_cutoff_local
+SG-DC1,SG,Singapore Distribution Center 1,Asia/Singapore,17:00
+SG-DC2,SG,Singapore Distribution Center 2,Asia/Singapore,17:00
+SG-HUB1,SG,Singapore Hub 1,Asia/Singapore,17:00
+MY-DC1,MY,Malaysia Distribution Center 1,Asia/Kuala_Lumpur,17:00
+MY-HUB1,MY,Malaysia Hub 1,Asia/Kuala_Lumpur,17:00
